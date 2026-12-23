@@ -25,8 +25,6 @@ The page you read on a screen is the page you print, so one source serves both r
 
 Decide who the document is for and keep each chapter focused on one practical outcome.
 
-![Example page layout diagram](../../assets/images/diagram.svg)
-
 ### Sketch the page
 
 ```text
@@ -36,6 +34,8 @@ main
   chapters and figures
 footer
 ```
+
+![Example page layout diagram](../../assets/images/diagram.svg)
 
 ## 2. Write
 
