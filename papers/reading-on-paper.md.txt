@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: reading-on-paper.md
+permalink: /papers/reading-on-paper/index.md
+---
