@@ -88,6 +88,44 @@ jobs:
           tar -xzf "$dl/$tarball" -C "$cli"
       - name: Check the built site
         run: ruby "$RUNNER_TEMP/mt-cli/exe/modootoday-check" . _site --twins
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Resolve theme tag for PDF build
+        id: pdf_ref
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=$(sed -nE "s/^remote_theme:[[:space:]]*['\"]?[^'\"@]+@(v[0-9]+\.[0-9]+\.[0-9]+)['\"]?$/\1/p" _config.yml)
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "invalid or missing theme tag"; exit 1; }
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          repository: modootoday/jekyll-theme-modootoday
+          ref: ${{ steps.pdf_ref.outputs.tag }}
+          path: mt-pdf-theme
+          persist-credentials: false
+      - name: Install Playwright Chromium for PDF build
+        shell: bash
+        run: |
+          npm --prefix "$RUNNER_TEMP/mt-pdf" install --no-save --no-audit --no-fund playwright
+          "$RUNNER_TEMP/mt-pdf/node_modules/.bin/playwright" install --with-deps chromium
+          ln -sfn "$RUNNER_TEMP/mt-pdf/node_modules" mt-pdf-theme/node_modules
+      - name: Build and verify two-pass PDF
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=$(ruby -ryaml -rdate -e '
+            c = YAML.safe_load_file("_config.yml", permitted_classes: [Date, Time], aliases: true) || {}
+            b = c["baseurl"].to_s.chomp("/")
+            puts(b == "/" ? "" : b)')
+          if [ -z "$base" ] && [ ! -f CNAME ] && [[ "$GITHUB_REPOSITORY" != *.github.io ]]; then
+            base="/${GITHUB_REPOSITORY#*/}"
+          fi
+          mkdir -p _site/pdf
+          node mt-pdf-theme/script/pdf/build-pdf.mjs \
+            --site _site --page / --out _site/pdf/site.pdf --base "$base" --strict-csp --check
+          rm -rf mt-pdf-theme
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
 

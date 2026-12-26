@@ -11,7 +11,7 @@ exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   favicon: brand
   csp: strict
-  print: {size: A4, footer: "© 2026 Example Press"}
+  print: {size: A4, footer: "© 2026 Example Press", pdf: true}
   math: {mode: static}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, toc: false, breadcrumb: false, pagination: false}}
