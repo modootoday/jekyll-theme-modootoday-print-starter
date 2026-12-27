@@ -1,5 +1,5 @@
 title: Example Press
-description: A print starter for jekyll-theme-modootoday, with a workbook and a paper that read on the web and print on A4 or Letter.
+description: A print starter for jekyll-theme-modootoday, with workbooks, papers, and verified two-pass PDF builds from one Markdown source.
 lang: en
 remote_theme: modootoday/jekyll-theme-modootoday@v2.12.0
 plugins: [jekyll-remote-theme, jekyll-sitemap]
@@ -8,10 +8,18 @@ sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); 
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
 exclude: [Gemfile, Gemfile.lock, README.md]
+include: [.well-known]
 modootoday:
   favicon: brand
   csp: strict
-  print: {size: A4, footer: "© 2026 Example Press"}
+  schema: {strict: true}
+  og_image: {path: /assets/images/og.webp, alt: "Example Press — Print-ready workbooks and papers", width: 1200, height: 630}
+  search: {palette: true}
+  pwa: {enabled: true, short_name: "Example Press"}
+  print: {size: A4, footer: "© 2026 Example Press", pdf: true}
   math: {mode: static}
+  doc_reading_time: true
+  link_preview: true
+  page_actions: {open_in: [claude, chatgpt]}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, toc: false, breadcrumb: false, pagination: false}}

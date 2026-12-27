@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: pdf-workflow.md
+permalink: /guides/pdf-workflow/index.md
+---

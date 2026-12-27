@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200"><rect width="400" height="200" fill="#f3f4f6" stroke="#9ca3af"/><circle cx="200" cy="100" r="60" fill="#cbd5e1" stroke="#475569" stroke-width="2"/><text x="200" y="105" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f172a">Layout</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img" aria-labelledby="ed-title ed-desc">
+  <title id="ed-title">Editorial print page anatomy</title>
+  <desc id="ed-desc">Side-by-side schematic comparing an A4 portrait page with header, text column, static figure, and footer against a matching browser layout.</desc>
+  <rect width="640" height="280" rx="8" fill="#F6F2EA" stroke="#D6CFC2" stroke-width="1.5"/>
+  <!-- Browser frame -->
+  <rect x="44" y="42" width="248" height="196" rx="6" fill="#FFFCF7" stroke="#334155" stroke-width="1.5"/>
+  <rect x="44" y="42" width="248" height="24" rx="6" fill="#E7E2D8"/>
+  <rect x="44" y="58" width="248" height="8" fill="#E7E2D8"/>
+  <circle cx="60" cy="54" r="3.5" fill="#9F1239"/>
+  <circle cx="72" cy="54" r="3.5" fill="#92400E"/>
+  <circle cx="84" cy="54" r="3.5" fill="#0F766E"/>
+  <text x="168" y="58" text-anchor="middle" font-family="monospace" font-size="10" fill="#57534E">web view</text>
+  <rect x="64" y="84" width="144" height="10" rx="2" fill="#1C1917"/>
+  <rect x="64" y="104" width="208" height="6" rx="2" fill="#C9C0B0"/>
+  <rect x="64" y="116" width="194" height="6" rx="2" fill="#C9C0B0"/>
+  <rect x="64" y="128" width="202" height="6" rx="2" fill="#C9C0B0"/>
+  <rect x="64" y="148" width="208" height="44" rx="4" fill="#F3E4E7" stroke="#9F1239" stroke-width="1"/>
+  <text x="168" y="174" text-anchor="middle" font-family="monospace" font-size="11" fill="#9F1239">static MathML / SVG</text>
+  <rect x="64" y="204" width="176" height="6" rx="2" fill="#C9C0B0"/>
+  <rect x="64" y="216" width="150" height="6" rx="2" fill="#C9C0B0"/>
+
+  <!-- Connector -->
+  <line x1="292" y1="140" x2="368" y2="140" stroke="#0F766E" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="368,140 359,135 359,145" fill="#0F766E"/>
+  <text x="330" y="130" text-anchor="middle" font-family="monospace" font-size="10" fill="#0F766E">same</text>
+  <text x="330" y="156" text-anchor="middle" font-family="monospace" font-size="10" fill="#0F766E">source</text>
+
+  <!-- A4 Print Sheet -->
+  <rect x="376" y="28" width="212" height="224" rx="3" fill="#FFFCF7" stroke="#1C1917" stroke-width="1.5"/>
+  <text x="394" y="48" font-family="monospace" font-size="9" fill="#57534E">HEADER</text>
+  <text x="570" y="48" text-anchor="end" font-family="monospace" font-size="9" fill="#9F1239">A4</text>
+  <line x1="394" y1="54" x2="570" y2="54" stroke="#D6CFC2" stroke-width="1"/>
+  <rect x="394" y="68" width="128" height="10" rx="2" fill="#1C1917"/>
+  <rect x="394" y="88" width="176" height="5" rx="2" fill="#C9C0B0"/>
+  <rect x="394" y="99" width="164" height="5" rx="2" fill="#C9C0B0"/>
+  <rect x="394" y="110" width="170" height="5" rx="2" fill="#C9C0B0"/>
+  <rect x="394" y="128" width="176" height="44" rx="3" fill="#E6F4F1" stroke="#0F766E" stroke-width="1"/>
+  <text x="482" y="154" text-anchor="middle" font-family="monospace" font-size="10" fill="#0F766E">numbered figure</text>
+  <rect x="394" y="184" width="152" height="5" rx="2" fill="#C9C0B0"/>
+  <rect x="394" y="195" width="138" height="5" rx="2" fill="#C9C0B0"/>
+  <line x1="394" y1="226" x2="570" y2="226" stroke="#D6CFC2" stroke-width="1"/>
+  <text x="394" y="240" font-family="monospace" font-size="9" fill="#57534E">Example Press</text>
+  <text x="570" y="240" text-anchor="end" font-family="monospace" font-size="9" fill="#57534E">1 / n</text>
+</svg>
