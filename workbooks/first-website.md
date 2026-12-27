@@ -52,7 +52,7 @@ main
 footer (running page footer on sheets 2+)
 ```
 
-<img src="../../assets/images/workbook-layout.svg" alt="Diagram showing one Markdown source file rendering both a continuous screen edition and mixed-orientation A4 or Letter printed workbook sheets" width="800" height="380">
+![Diagram showing one Markdown source file rendering both a continuous screen edition and mixed-orientation A4 or Letter printed workbook sheets](../../assets/images/workbook-layout.svg)
 
 ## 2. Write
 

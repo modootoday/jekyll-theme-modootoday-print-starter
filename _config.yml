@@ -15,7 +15,7 @@ modootoday:
   schema: {strict: true}
   og_image: {path: /assets/images/og.webp, alt: "Example Press — Print-ready workbooks and papers", width: 1200, height: 630}
   search: {palette: true}
-  pwa: {enabled: true, short_name: "Example Press"}
+  pwa: {enabled: true, short_name: "Ex. Press"}
   print: {size: A4, footer: "© 2026 Example Press", pdf: true}
   math: {mode: static}
   doc_reading_time: true
