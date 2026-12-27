@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" aria-labelledby="wl-title wl-desc">
+  <title id="wl-title">Single-source workbook layout flow</title>
+  <desc id="wl-desc">Diagram showing one Markdown source rendering both a continuous web page and paginated A4 or Letter workbook sheets with cover, portrait chapters, landscape table, and print-only answer key.</desc>
+  <rect width="800" height="380" rx="8" fill="#F6F2EA" stroke="#D6CFC2" stroke-width="1.5"/>
+  <text x="32" y="38" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1C1917">Single-source workbook pagination</text>
+  <text x="32" y="58" font-family="sans-serif" font-size="12" fill="#57534E">One Markdown file drives screen reading and mixed-orientation A4/Letter printing</text>
+
+  <!-- Source box -->
+  <rect x="32" y="120" width="176" height="148" rx="6" fill="#FFFCF7" stroke="#1C1917" stroke-width="1.5"/>
+  <rect x="32" y="120" width="176" height="28" rx="6" fill="#1C1917"/>
+  <rect x="32" y="140" width="176" height="8" fill="#1C1917"/>
+  <text x="120" y="139" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold" fill="#FFFCF7">first-website.md</text>
+  <text x="48" y="170" font-family="monospace" font-size="11" fill="#9F1239">print: workbook</text>
+  <text x="48" y="190" font-family="monospace" font-size="11" fill="#334155">sections:</text>
+  <text x="56" y="208" font-family="monospace" font-size="10" fill="#57534E">- ch1, ch2</text>
+  <text x="56" y="224" font-family="monospace" font-size="10" fill="#57534E">- page: landscape</text>
+  <text x="56" y="240" font-family="monospace" font-size="10" fill="#57534E">- print: false</text>
+  <text x="56" y="256" font-family="monospace" font-size="10" fill="#57534E">- print: only</text>
+
+  <!-- Arrows -->
+  <line x1="208" y1="162" x2="278" y2="114" stroke="#0F766E" stroke-width="2"/>
+  <polygon points="278,114 268,115 273,122" fill="#0F766E"/>
+  <line x1="208" y1="226" x2="278" y2="262" stroke="#9F1239" stroke-width="2"/>
+  <polygon points="278,262 272,253 268,261" fill="#9F1239"/>
+
+  <!-- Screen row -->
+  <rect x="284" y="84" width="484" height="96" rx="6" fill="#FFFCF7" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="304" y="108" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F766E">SCREEN EDITION (CONTINUOUS SCROLL)</text>
+  <rect x="304" y="122" width="84" height="40" rx="4" fill="#E6F4F1" stroke="#0F766E" stroke-width="1"/>
+  <text x="346" y="146" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1C1917">Chapters</text>
+  <rect x="398" y="122" width="90" height="40" rx="4" fill="#E6F4F1" stroke="#0F766E" stroke-width="1"/>
+  <text x="443" y="146" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1C1917">Wide Table</text>
+  <rect x="498" y="122" width="82" height="40" rx="4" fill="#E6F4F1" stroke="#0F766E" stroke-width="1"/>
+  <text x="539" y="146" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1C1917">FAQ / Check</text>
+  <rect x="590" y="122" width="84" height="40" rx="4" fill="#F1F5F9" stroke="#334155" stroke-width="1"/>
+  <text x="632" y="146" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1C1917">Screen Links</text>
+  <rect x="684" y="122" width="68" height="40" rx="4" fill="#FAF8F4" stroke="#B8AEA0" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="718" y="146" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#78716C">No Key</text>
+
+  <!-- Print row -->
+  <rect x="284" y="202" width="484" height="136" rx="6" fill="#FFFCF7" stroke="#9F1239" stroke-width="1.5"/>
+  <text x="304" y="226" font-family="sans-serif" font-size="12" font-weight="bold" fill="#9F1239">PRINT EDITION (A4 / LETTER SHEETS)</text>
+
+  <!-- Portrait Cover -->
+  <rect x="304" y="242" width="66" height="80" rx="3" fill="#F6F2EA" stroke="#1C1917" stroke-width="1.2"/>
+  <text x="337" y="276" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1C1917">Cover</text>
+  <text x="337" y="292" text-anchor="middle" font-family="monospace" font-size="9" fill="#57534E">p. 1</text>
+
+  <!-- Portrait Ch1-2 -->
+  <rect x="382" y="242" width="76" height="80" rx="3" fill="#FFFFFF" stroke="#57534E" stroke-width="1.2"/>
+  <text x="420" y="276" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1C1917">Ch 1 &amp; 2</text>
+  <text x="420" y="292" text-anchor="middle" font-family="monospace" font-size="9" fill="#57534E">portrait</text>
+
+  <!-- Landscape Table -->
+  <rect x="470" y="254" width="110" height="68" rx="3" fill="#F3E4E7" stroke="#9F1239" stroke-width="1.2"/>
+  <text x="525" y="284" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#9F1239">Wide Table</text>
+  <text x="525" y="300" text-anchor="middle" font-family="monospace" font-size="9" fill="#57534E">landscape</text>
+
+  <!-- FAQ + Run-on Checklist -->
+  <rect x="592" y="242" width="78" height="80" rx="3" fill="#FFFFFF" stroke="#57534E" stroke-width="1.2"/>
+  <text x="631" y="274" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1C1917">FAQ +</text>
+  <text x="631" y="288" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1C1917">Checklist</text>
+  <text x="631" y="304" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#57534E">break: none</text>
+
+  <!-- Print-only Answers -->
+  <rect x="682" y="242" width="70" height="80" rx="3" fill="#FEF3C7" stroke="#92400E" stroke-width="1.2"/>
+  <text x="717" y="276" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#92400E">Answers</text>
+  <text x="717" y="292" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#78350F">print: only</text>
+
+  <text x="32" y="362" font-family="monospace" font-size="10" fill="#78716C">Note: print: only sections remain visible in HTML and Markdown twins — never place confidential material inside them.</text>
+</svg>

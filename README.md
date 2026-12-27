@@ -1,6 +1,6 @@
 # Example Press
 
-A print starter for jekyll-theme-modootoday, with a workbook and a paper that read on the web and print on A4 or Letter.
+A print starter for jekyll-theme-modootoday, with workbooks, papers, and verified two-pass PDF builds from one Markdown source.
 
 A print starter for [jekyll-theme-modootoday](https://github.com/modootoday/jekyll-theme-modootoday) 2.12.0. Pages are plain GitHub Markdown; the theme's layouts, includes and CSS style them.
 
@@ -35,12 +35,12 @@ bundle exec jekyll serve
 |---|---|
 | `preset` | `default` |
 | `csp` | `strict` |
-| `schema.strict` | `off` |
+| `schema.strict` | `on` |
 | `search` | `builtin` |
-| `pwa` | `off` |
-| `print` | `on` |
+| `pwa` | `on` |
+| `print` | `on (pdf)` |
 | `feeds` | `auto` |
-| `.well-known` | `off` |
+| `.well-known` | `included` |
 | `languages` | `en` |
 
 ## 5-minute launch checklist
@@ -63,7 +63,7 @@ bundle exec jekyll serve
 Every page has a Markdown twin at `<page>/index.md`. After adding, renaming or deleting a page, sync stubs, build and check:
 
 ```sh
-bundle exec modootoday-stubs . --twins --write
+bundle exec modootoday-stubs . --twins --pwa --write
 bundle exec jekyll build
 bundle exec modootoday-check . _site --twins --github-pages
 ```

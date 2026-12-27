@@ -1,3 +1,7 @@
 - {title: Home, url: /}
+- {title: Catalog, url: /catalog/}
 - {title: Workbook, url: /workbooks/first-website/}
 - {title: Paper, url: /papers/reading-on-paper/}
+- {title: PDF Guide, url: /guides/pdf-workflow/}
+- {title: Colophon, url: /colophon/}
+- {title: About, url: /about/}
