@@ -10,7 +10,7 @@ sources:
 
 Setting `pdf: true` under `modootoday.print` in `_config.yml` activates the Track A two-pass headless Chromium PDF build in `.github/workflows/pages.yml` on theme versions `v1.23.0` and later (including `v2.12.0`).
 
-<img src="../../assets/images/paper-pipeline.svg" alt="Two-pass PDF build pipeline showing static HTML input, Pass 1 outline extraction, Pass 2 textContent TOC page injection, mismatch verification, and tagged PDF output" width="800" height="340">
+![Two-pass PDF build pipeline showing static HTML input, Pass 1 outline extraction, Pass 2 textContent TOC page injection, mismatch verification, and tagged PDF output](../../assets/images/paper-pipeline.svg)
 
 ## Enable PDF builds in `_config.yml`
 

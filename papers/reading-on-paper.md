@@ -46,7 +46,7 @@ To satisfy strict Content Security Policies without client-side JavaScript math 
 
 Each diagram uses a warm paper background, high-contrast ink strokes, and explicit dimensions so layout shifts stay at zero during browser load and print rendering.
 
-<img src="../../assets/images/diagram.svg" alt="Schematic comparing a browser layout view with static MathML and SVG against a matching A4 portrait print sheet with running header and footer" width="640" height="280">
+![Schematic comparing a browser layout view with static MathML and SVG against a matching A4 portrait print sheet with running header and footer](../../assets/images/diagram.svg)
 
 *Figure setup: matching browser and A4 portrait geometry*
 
@@ -62,7 +62,7 @@ $$
 
 When `modootoday.print.pdf: true` is enabled in `_config.yml`, the site workflow exports a tagged PDF through headless Chromium and verifies bookmark page numbers across two passes[^3].
 
-<img src="../../assets/images/paper-pipeline.svg" alt="Pipeline diagram showing static HTML and MathML passing through Chromium Pass 1 outline extraction, Pass 2 TOC page injection via textContent, and tagged PDF mismatch verification" width="800" height="340">
+![Pipeline diagram showing static HTML and MathML passing through Chromium Pass 1 outline extraction, Pass 2 TOC page injection via textContent, and tagged PDF mismatch verification](../../assets/images/paper-pipeline.svg)
 
 *Two-pass PDF rendering and bookmark verification pipeline*
 
