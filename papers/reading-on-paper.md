@@ -58,6 +58,8 @@ $$
 E = mc^2
 $$
 
+Even inline references such as $E = mc^2$ render as static MathML under strict CSP without client-side scripts.
+
 ### Two-pass PDF build integration
 
 When `modootoday.print.pdf: true` is enabled in `_config.yml`, the site workflow exports a tagged PDF through headless Chromium and verifies bookmark page numbers across two passes[^3].
