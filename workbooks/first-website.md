@@ -37,7 +37,9 @@ Write a one-sentence objective before creating pages. Keep each chapter scoped t
 
 ### Map the information architecture
 
-Group content into predictable sections: introduction, step-by-step instructions, reference tables, verification checklist, and review questions. Separate screen navigation helpers from print-only appendices using section metadata rather than conditional templates.
+Group content into predictable sections: intro, steps, reference tables, checklist, and review questions.
+
+Separate screen navigation helpers from print-only appendices using section metadata rather than conditional templates.
 
 ### Sketch the page anatomy
 

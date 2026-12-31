@@ -8,7 +8,9 @@ sources:
 ---
 # About Example Press
 
-Example Press is the official print starter for `jekyll-theme-modootoday`. It exists to prove that technical teams, educators, and independent publishers can maintain clean web documentation and press-ready PDFs from a single repository of plain Markdown files.
+Example Press is the official print starter for `jekyll-theme-modootoday`.
+
+It shows how teams, educators, and publishers can ship clean web docs and press-ready PDFs from one plain-Markdown repository.
 
 ## Editorial principles
 
