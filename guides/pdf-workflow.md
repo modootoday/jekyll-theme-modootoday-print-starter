@@ -29,8 +29,8 @@ You can also add an optional single-line `header:` string (suppressed automatica
 
 ## How the two passes work
 
-1. **Pass 1 (outline extraction):** Headless Chromium loads the built static site over a local HTTP server with strict CSP headers enabled, emulates `media: "print"`, and prints a tagged PDF with `outline: true`. `outline.mjs` parses the resulting bookmark tree and extracts each heading's page number.
-2. **Pass 2 (table of contents fill):** When a page contains `[data-mt-pdf-toc]`, the script writes page numbers into matching `[data-mt-toc-target="<id>"] .mt-toc-page` elements using `textContent` only—zero `innerHTML`, zero inline scripts, and zero Jekyll rebuilds.
+1. **Pass 1 (outline extraction):** Chromium loads `_site` over local HTTP with strict CSP headers, prints a tagged PDF (`outline: true`), and `outline.mjs` reads each heading's page number.
+2. **Pass 2 (TOC fill):** For `[data-mt-pdf-toc]` pages, the script fills matching `.mt-toc-page` nodes with `textContent` only—no `innerHTML`, no inline scripts, and no Jekyll rebuild.
 3. **Mismatch guard (`--check`):** The script compares pass-1 and pass-2 bookmark trees. If any heading shifted pages, it retries once to converge and exits `1` on unresolved drift so stale page numbers never ship.
 
 ## Running locally
@@ -59,7 +59,9 @@ Add `--toc-json dist/toc.json` to emit the extracted bookmark outline as structu
 
 ## What stays intentionally out of scope
 
-The Track A workflow targets clean digital booklets, handbooks, and technical papers. Commercial prepress concerns—bleed, crop marks, CMYK separations, custom `@page` margins, two-column academic typesetting, and external engines such as LaTeX, Typst, or WeasyPrint—remain intentionally outside this starter's scope.
+Track A targets clean digital booklets, handbooks, and technical papers.
+
+Commercial prepress—bleed, crop marks, CMYK, custom `@page` margins, two-column layouts, and external engines (LaTeX, Typst, WeasyPrint)—stays outside this starter's scope.
 
 ## Related pages
 

@@ -7,6 +7,8 @@ summary: "Example Press demonstrates jekyll-theme-modootoday print editions: a m
 
 Documents authored once in plain Markdown, published cleanly on the web, and paginated for A4 or Letter printing without external PDF engines, inline scripts, or runtime math bundles.
 
+![Example Press diagram showing A4 portrait and landscape sheets with two-pass PDF verification](assets/images/hero.svg#light)
+
 ## Featured editions
 
 - [Build your first website](workbooks/first-website.md) — a practical workbook demonstrating cover metadata (`edition`, `date`, `authors`), manual section breaks, a landscape comparison table with numbered caption, expanded FAQ print answers, a run-on checklist, screen-only links, and a print-only answer key.
